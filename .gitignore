@@ -43,7 +43,10 @@ run_lora.sh
 !run_openhands.py
 !run_deagle.py
 !run_ugem.py
+!share_list_tool/*.py
+share_list_tool/work/
 deepseek_v3_tokenizer/
 failure/*.pkl
 ICML_rebuttal
 UGemCutter-linux
+share_list_tool/web_next/

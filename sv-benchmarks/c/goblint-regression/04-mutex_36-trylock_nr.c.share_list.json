@@ -1,0 +1,40 @@
+{
+  "reviewed": true,
+  "reviewed_at": "2026-12-17T14:40:47+08:00",
+  "confirmed": ["F:pointer_from_call@sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:74"],
+  "share_list": [
+    {
+      "key": "mutex",
+      "type": ["global"],
+      "decl": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:25",
+      "impl": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:25",
+      "use": [
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:34", "op": ["R", "W"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:39", "op": ["R", "W"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:54", "op": ["R", "W"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:59", "op": ["R", "W"], "type": "direct", "level": 1}
+      ]
+    },
+    {
+      "key": "counter",
+      "type": ["global"],
+      "decl": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:26",
+      "impl": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:26",
+      "use": [
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:38", "op": ["R", "W"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:58", "op": ["R"], "type": "direct", "level": 1}
+      ]
+    },
+    {
+      "key": "end_time",
+      "type": ["global"],
+      "decl": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:27",
+      "impl": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:27",
+      "use": [
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:33", "op": ["R"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:52", "op": ["R"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_36-trylock_nr.c:78", "op": ["W"], "type": "direct", "level": 1}
+      ]
+    }
+  ]
+}

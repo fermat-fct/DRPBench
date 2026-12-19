@@ -1,0 +1,16 @@
+{
+  "reviewed": true,
+  "reviewed_at": "2026-12-17T14:19:48+08:00",
+  "share_list": [
+    {
+      "key": "myglobal",
+      "type": ["global"],
+      "decl": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_20-stdfun_rc.c:11",
+      "impl": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_20-stdfun_rc.c:11",
+      "use": [
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_20-stdfun_rc.c:14", "op": ["R", "W"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/04-mutex_20-stdfun_rc.c:21", "op": ["W"], "type": "direct", "level": 1}
+      ]
+    }
+  ]
+}
