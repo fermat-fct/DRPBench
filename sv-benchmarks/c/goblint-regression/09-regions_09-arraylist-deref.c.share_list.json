@@ -1,7 +1,7 @@
 {
   "reviewed": true,
-  "reviewed_at": "2026-12-23T15:21:32+08:00",
-  "confirmed": ["A:slot.next@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:31", "A:slot.next@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:60", "A:slot@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:31", "A:slot@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:43", "A:slot@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:55", "A:slot@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:60", "N:041bd3ddedf9", "N:47d40d4264f4", "N:483d4fd85f34", "N:72ac88e62eab", "N:8fd971a6eaad", "N:afa8e272f9b7", "N:c0510e99a468", "N:c237fb93ade4", "N:ca176ec6345e"],
+  "reviewed_at": "2026-12-30T15:18:05+08:00",
+  "confirmed": ["A:p@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:27", "A:p@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:43", "A:p@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:54", "A:p@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:55", "A:slot.next@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:31", "A:slot.next@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:60", "A:slot@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:31", "A:slot@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:43", "A:slot@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:55", "A:slot@DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:60", "N:041bd3ddedf9", "N:47d40d4264f4", "N:483d4fd85f34", "N:72ac88e62eab", "N:8fd971a6eaad", "N:afa8e272f9b7", "N:c0510e99a468", "N:c237fb93ade4", "N:ca176ec6345e"],
   "share_list": [
     {
       "key": "slot.next",
@@ -22,6 +22,38 @@
       "impl": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:20",
       "use": [
         {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:61", "op": ["R"], "type": "indirect", "level": 3}
+      ]
+    },
+    {
+      "key": "p.datum",
+      "type": ["escape_local", "heap"],
+      "decl": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:19",
+      "impl": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:24",
+      "use": [
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:25", "op": ["W"], "type": "direct", "level": 2}
+      ]
+    },
+    {
+      "key": "p.next",
+      "type": ["escape_local", "heap"],
+      "decl": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:20",
+      "impl": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:24",
+      "use": [
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:26", "op": ["W"], "type": "direct", "level": 2}
+      ]
+    },
+    {
+      "key": "p",
+      "type": ["escape_local", "heap"],
+      "decl": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:24",
+      "impl": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:24",
+      "use": [
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:25", "op": ["W"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:26", "op": ["W"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:27", "op": ["A"], "type": "direct", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:43", "op": ["A"], "type": "indirect", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:54", "op": ["A"], "type": "indirect", "level": 1},
+        {"line": "DRPBench/sv-benchmarks/c/goblint-regression/09-regions_09-arraylist-deref.c:55", "op": ["A"], "type": "indirect", "level": 1}
       ]
     },
     {
